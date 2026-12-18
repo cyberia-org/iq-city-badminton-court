@@ -1,0 +1,8 @@
+[package]
+name = "badminton-core"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+description = "Core BWF 21-point rally scoreboard and court tips engine for IQ City Badminton Court"
+
+[dependencies]
