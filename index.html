@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>IQ City Badminton Court – 21-Point Scoreboard &amp; Court Info, Durgapur</title>
+<meta name="description" content="Badminton Court at Kids play Area, MD Block Rd, IQ City, Durgapur 713205. Live Rust+WASM 21-point BWF scoreboard, court tips, and directions.">
+<link rel="stylesheet" href="./styles.css">
+<!-- SEO & Schema.org -->
+<meta name="robots" content="index, follow" />
+<link rel="canonical" href="https://cyberia-org.github.io/iq-city-badminton-court/" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="cyberia-org" />
+<meta property="og:title" content="IQ City Badminton Court – 21-Point Scoreboard &amp; Court Info, Durgapur" />
+<meta property="og:description" content="Badminton Court at Kids play Area, MD Block Rd, IQ City, Durgapur 713205. Live Rust+WASM 21-point BWF scoreboard, court tips, and directions." />
+<meta property="og:url" content="https://cyberia-org.github.io/iq-city-badminton-court/" />
+<meta name="twitter:card" content="summary" />
+<meta name="twitter:title" content="IQ City Badminton Court – 21-Point Scoreboard &amp; Court Info, Durgapur" />
+<meta name="twitter:description" content="Badminton Court at Kids play Area, MD Block Rd, IQ City, Durgapur 713205. Live Rust+WASM 21-point BWF scoreboard, court tips, and directions." />
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SportsActivityLocation", "name": "Badminton Court (IQ City)", "url": "https://cyberia-org.github.io/iq-city-badminton-court/", "address": {"@type": "PostalAddress", "streetAddress": "H89M+GPM Kids play Area, MD Block Rd", "addressLocality": "Durgapur", "addressRegion": "West Bengal", "postalCode": "713205", "addressCountry": "IN"}, "aggregateRating": {"@type": "AggregateRating", "ratingValue": "5.0", "bestRating": "5", "worstRating": "1"}, "hasMap": "https://maps.app.goo.gl/j2azEKoSSrWBnNF26?g_st=ac"}</script>
+<!-- /SEO -->
+</head>
+<body>
+<header class="nav">
+  <strong>🏸 IQ City Badminton</strong>
+  <nav><a href="#scoreboard">Scoreboard</a><a href="#guide">Guide</a><a href="#visit">Location</a><a href="#docs">Docs</a></nav>
+</header>
+<main>
+  <section class="hero">
+    <h1>IQ City <span>Badminton Court</span></h1>
+    <p>Badminton court · Kids Play Area, MD Block Rd, Durgapur · <b>★ 5.0</b> on Google Maps</p>
+    <svg class="court-svg" viewBox="0 0 440 220" role="img" aria-label="Badminton court diagram">
+      <rect x="8" y="8" width="424" height="204" rx="10" fill="#102e23" stroke="#84cc16" stroke-width="3"/>
+      <rect x="28" y="24" width="384" height="172" fill="none" stroke="#ecfdf5" stroke-width="2"/>
+      <line x1="220" y1="24" x2="220" y2="196" stroke="#84cc16" stroke-width="3" stroke-dasharray="6 4"/>
+      <line x1="150" y1="24" x2="150" y2="196" stroke="#ecfdf5" stroke-width="1.5"/>
+      <line x1="290" y1="24" x2="290" y2="196" stroke="#ecfdf5" stroke-width="1.5"/>
+      <line x1="28" y1="110" x2="150" y2="110" stroke="#ecfdf5" stroke-width="1.5"/>
+      <line x1="290" y1="110" x2="412" y2="110" stroke="#ecfdf5" stroke-width="1.5"/>
+      <line x1="56" y1="24" x2="56" y2="196" stroke="#ecfdf5" stroke-width="1.5"/>
+      <line x1="384" y1="24" x2="384" y2="196" stroke="#ecfdf5" stroke-width="1.5"/>
+    </svg>
+    <div class="cta-row">
+      <a class="btn" href="#visit">Get Directions</a>
+    </div>
+  </section>
+
+  <section id="scoreboard">
+    <h2>21-Point BWF Rally Scoreboard</h2>
+    <p class="note">Powered by Rust + WebAssembly (win by 2 after 20–20, sudden-death cap at 30).</p>
+    <div class="score-wrap">
+      <div class="score-card">
+        <span>Team A</span>
+        <strong id="score-a">0</strong>
+        <button id="add-a" type="button">+1 Point</button>
+      </div>
+      <div class="score-mid">
+        <span id="status" class="status">In Progress</span>
+        <button id="reset-score" type="button" class="reset-btn">Reset</button>
+      </div>
+      <div class="score-card">
+        <span>Team B</span>
+        <strong id="score-b">0</strong>
+        <button id="add-b" type="button">+1 Point</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide">
+    <h2>Court &amp; Gear Guide</h2>
+    <p class="note">Sample community court tips – check local resident notices at the court.</p>
+    <div id="tabs" class="tabs" role="tablist"></div>
+    <ul id="items" class="items"></ul>
+  </section>
+
+  <section id="visit">
+    <h2>Location</h2>
+    <p id="addr">H89M+GPM Kids play Area, MD Block Rd, West Bengal 713205</p>
+    <ul class="facts">
+      <li>🏸 Category: Badminton court</li>
+      <li>📍 Plus code: H89M+GPM</li>
+    </ul>
+    <a class="btn" target="_blank" rel="noopener" href="https://maps.app.goo.gl/j2azEKoSSrWBnNF26?g_st=ac">Open in Google Maps</a>
+  </section>
+
+  <section id="docs">
+    <h2>Project docs</h2>
+    <ul class="facts">
+      <li>📐 <a href="https://github.com/cyberia-org/iq-city-badminton-court/blob/main/docs/SDD.md" target="_blank" rel="noopener">Software Design Document (SDD)</a></li>
+      <li>🔁 <a href="https://github.com/cyberia-org/iq-city-badminton-court/blob/main/docs/SDLC.md" target="_blank" rel="noopener">SDLC</a></li>
+      <li>🏃 <a href="https://github.com/cyberia-org/iq-city-badminton-court/blob/main/docs/AGILE-SPRINTS.md" target="_blank" rel="noopener">Agile sprints</a></li>
+      <li>📊 <a href="./cocomo.html">COCOMO II (2000) Web Report (USD &amp; INR)</a> · <a href="https://github.com/cyberia-org/iq-city-badminton-court/blob/main/docs/COCOMO-2000-REPORT.md" target="_blank" rel="noopener">COCOMO II (2000) report</a></li>
+    </ul>
+  </section>
+</main>
+<footer>© IQ City Badminton Court landing page · Built with Rust + WASM · Address, plus code &amp; rating from Google Maps · Court tips are sample content</footer>
+<script type="module" src="./app.js"></script>
+</body>
+</html>

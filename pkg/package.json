@@ -1,0 +1,17 @@
+{
+  "name": "badminton-wasm",
+  "type": "module",
+  "description": "WebAssembly bindings for IQ City Badminton Court landing page",
+  "version": "0.1.0",
+  "license": "MIT",
+  "files": [
+    "badminton_wasm_bg.wasm",
+    "badminton_wasm.js",
+    "badminton_wasm.d.ts"
+  ],
+  "main": "badminton_wasm.js",
+  "types": "badminton_wasm.d.ts",
+  "sideEffects": [
+    "./snippets/*"
+  ]
+}
